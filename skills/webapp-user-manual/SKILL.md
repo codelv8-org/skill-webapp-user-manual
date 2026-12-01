@@ -3,7 +3,7 @@ name: webapp-user-manual
 description: Generate professional, comprehensive user manuals and guides for Web Applications in Markdown or self-contained interactive HTML format. Use when asked to write user manuals, user guides, คู่มือการใช้งาน, คู่มือผู้ใช้, คู่มือระบบเว็บ, or documentation for web systems. Compatible with Antigravity, Claude Code, and Codex.
 category: Document
 tags: [document, user-manual, user-guide, webapp, documentation, html, markdown]
-version: 1.0.0
+version: 1.0.1
 agents:
   - antigravity
   - claude-code
@@ -154,6 +154,6 @@ Skill นี้ออกแบบตามมาตรฐาน Phase 1 เพ�
 
 ## 📂 เทมเพลตและเอกสารอ้างอิงภายใน Skill (Skill Assets)
 
-- [templates/manual-template.html](file:///d:/Projects/skills/skills/webapp-user-manual/templates/manual-template.html): โครงร่าง HTML Manual สมบูรณ์แบบ (Responsive, Sidebar, Search, Print-friendly CSS)
-- [templates/manual-template.md](file:///d:/Projects/skills/skills/webapp-user-manual/templates/manual-template.md): โครงร่าง Markdown พร้อมตารางและ Callout
-- [references/style-guide.md](file:///d:/Projects/skills/skills/webapp-user-manual/references/style-guide.md): พจนานุกรมคำศัพท์และคู่มือการใช้ภาษาสำหรับเขียนคู่มือไอที
+- [templates/manual-template.html](templates/manual-template.html): โครงร่าง HTML Manual สมบูรณ์แบบ (Responsive, Sidebar, Search, Print-friendly CSS)
+- [templates/manual-template.md](templates/manual-template.md): โครงร่าง Markdown พร้อมตารางและ Callout
+- [references/style-guide.md](references/style-guide.md): พจนานุกรมคำศัพท์และคู่มือการใช้ภาษาสำหรับเขียนคู่มือไอที
